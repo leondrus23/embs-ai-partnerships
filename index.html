@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Head of AI Partnerships US — Leo Thornton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0d2137;
+    --navy-mid: #1a3350;
+    --teal: #0091ae;
+    --teal-light: #5ec9e0;
+    --amber: #f59e0b;
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --border: #e5e7eb;
+    --text: #111827;
+    --muted: #6b7280;
+    --chip-bg: #f1f5f9;
+    --chip-text: #475569;
+    --radius: 12px;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 15px;
+  }
+
+  .header {
+    background: var(--navy);
+    color: #fff;
+    padding: 56px 40px 48px;
+    text-align: center;
+  }
+  .header .eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--teal-light);
+    margin-bottom: 14px;
+  }
+  .header h1 {
+    font-size: clamp(26px, 4vw, 40px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 8px;
+    color: #fff;
+  }
+  .header .subtitle {
+    font-size: 16px;
+    color: #93c5d8;
+    margin-bottom: 28px;
+  }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  .badge {
+    background: rgba(0,145,174,0.18);
+    border: 1px solid rgba(94,201,224,0.35);
+    color: var(--teal-light);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+  }
+
+  .insight {
+    background: var(--navy-mid);
+    color: #fff;
+    padding: 56px 40px;
+  }
+  .insight .section-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--teal-light);
+    margin-bottom: 18px;
+  }
+  .insight h2 {
+    font-size: clamp(20px, 2.8vw, 28px);
+    font-weight: 700;
+    line-height: 1.3;
+    max-width: 820px;
+    margin-bottom: 16px;
+    color: #fff;
+  }
+  .insight .edp-body {
+    font-size: 15.5px;
+    color: #b8d4e0;
+    max-width: 800px;
+    margin-bottom: 44px;
+    line-height: 1.75;
+  }
+  .edp-body strong { color: var(--teal-light); }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 940px;
+  }
+  .stat-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(94,201,224,0.2);
+    border-radius: var(--radius);
+    padding: 24px 20px 20px;
+  }
+  .stat-card .number {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--teal-light);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .stat-card .label {
+    font-size: 12.5px;
+    color: #93c5d8;
+    line-height: 1.45;
+  }
+
+  .container {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  .section { padding: 64px 0 48px; }
+  .section-header { margin-bottom: 36px; }
+  .section-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 8px;
+  }
+  .section-header h2 {
+    font-size: clamp(20px, 2.5vw, 26px);
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .alert-box {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 4px solid var(--amber);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin-bottom: 36px;
+    font-size: 13.5px;
+    color: #92400e;
+    line-height: 1.65;
+  }
+  .alert-box strong { color: #78350f; }
+
+  .plays-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+  }
+  .play-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--teal);
+    border-radius: var(--radius);
+    padding: 28px 26px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .play-card .play-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--teal);
+    background: #e6f7fa;
+    padding: 3px 10px;
+    border-radius: 4px;
+    width: fit-content;
+  }
+  .play-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.3;
+  }
+  .play-card .play-body {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.7;
+    flex-grow: 1;
+  }
+  .target-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .chip {
+    background: var(--chip-bg);
+    color: var(--chip-text);
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  .proof-point {
+    border-left: 3px solid var(--amber);
+    background: #fffbeb;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: #78350f;
+    line-height: 1.55;
+    border-radius: 0 6px 6px 0;
+  }
+  .proof-point strong { color: #92400e; }
+
+  .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+
+  .plan-section { padding: 64px 0; }
+  .plan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .phase-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .phase-header {
+    background: var(--navy);
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .phase-num {
+    width: 36px; height: 36px;
+    background: var(--teal);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800; color: #fff;
+    flex-shrink: 0;
+  }
+  .phase-meta { color: #fff; }
+  .phase-meta .phase-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 1.5px;
+    text-transform: uppercase; color: var(--teal-light);
+  }
+  .phase-meta h3 { font-size: 15px; font-weight: 700; }
+  .phase-body { padding: 22px; }
+  .phase-body ul {
+    list-style: none;
+    display: flex; flex-direction: column; gap: 11px;
+    margin-bottom: 18px;
+  }
+  .phase-body li {
+    font-size: 13.5px; color: #374151; line-height: 1.5;
+    padding-left: 18px; position: relative;
+  }
+  .phase-body li::before {
+    content: "→"; position: absolute; left: 0;
+    color: var(--teal); font-weight: 700; font-size: 13px;
+  }
+  .deliverable-box {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 12.5px; color: #166534; font-weight: 600;
+  }
+  .deliverable-box span {
+    display: block; font-size: 10px; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase;
+    color: #15803d; margin-bottom: 4px;
+  }
+
+  .why-section {
+    background: var(--navy);
+    padding: 64px 40px;
+    color: #fff;
+  }
+  .why-section .section-tag { color: var(--teal-light); margin-bottom: 8px; }
+  .why-section h2 { color: #fff; font-size: clamp(20px, 2.5vw, 26px); font-weight: 700; margin-bottom: 36px; }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 960px; margin: 0 auto;
+  }
+  .why-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(94,201,224,0.2);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+  }
+  .why-icon { font-size: 22px; margin-bottom: 12px; display: block; }
+  .why-card h4 { font-size: 14px; font-weight: 700; color: var(--teal-light); margin-bottom: 10px; }
+  .why-card p { font-size: 13px; color: #93c5d8; line-height: 1.65; }
+
+  .footer {
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+    padding: 36px 40px;
+    display: flex; flex-wrap: wrap;
+    justify-content: space-between; align-items: center; gap: 16px;
+  }
+  .footer-left { font-size: 13.5px; color: var(--muted); }
+  .footer-left strong { color: var(--navy); font-weight: 600; }
+  .footer-right { font-size: 13px; color: var(--muted); text-align: right; }
+  .footer a { color: var(--teal); text-decoration: none; font-weight: 500; }
+
+  @media (max-width: 600px) {
+    .header, .insight, .why-section { padding-left: 24px; padding-right: 24px; }
+    .container { padding: 0 20px; }
+    .footer { padding: 28px 20px; text-align: left; }
+    .footer-right { text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="eyebrow">GTM Strategy · Pre-Read for Justian Blount, EMBS</div>
+  <h1>How I'd Build the US AI Partnerships Engine</h1>
+  <p class="subtitle">Head of AI Partnerships US (NVIDIA · Anthropic · OpenAI) — Leo Thornton</p>
+  <div class="badge-row">
+    <span class="badge">AWS AI Practitioner Certified</span>
+    <span class="badge">GCP Generative AI Leader</span>
+    <span class="badge">Zero-to-One Builder · $30M+ Pipeline</span>
+    <span class="badge">AWS L8 Adopted GTM Framework</span>
+  </div>
+</div>
+
+<!-- INSIGHT BLOCK -->
+<div class="insight">
+  <div class="section-label">The Structural Diagnosis</div>
+  <h2>The role was written before two of the three named partners became consulting competitors.</h2>
+  <p class="edp-body">
+    On May 12, 2026, OpenAI launched its Deployment Company and acquired Tomoro — a London-based AI consulting firm with <strong>150 Forward Deployed Engineers</strong> whose production clients include Tesco, Virgin Atlantic, and Supercell. One week earlier, Anthropic closed a <strong>$1.5B JV with Goldman Sachs and Blackstone</strong>. Both are now in the enterprise implementation business. Any IT consulting firm holding active partnership agreements with all three vendors is now managing a structural conflict, not a portfolio. <strong>NVIDIA has not launched a competing consulting arm</strong> — it remains the clean distribution anchor. Anthropic and OpenAI require a subcontract delivery frame. And there is a hidden commercial fault line in the Azure OpenAI stack that most candidates will not name in this conversation.
+  </p>
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="number">150</div>
+      <div class="label">Forward Deployed Engineers OpenAI acquired via Tomoro (May 12, 2026) — now competing for enterprise implementation SOWs</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">$5.5B</div>
+      <div class="label">PE capital behind Anthropic + OpenAI consulting JVs — both in the enterprise delivery market as of May 2026</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">0</div>
+      <div class="label">NVIDIA competing consulting arms launched — clean distribution partner with no channel conflict</div>
+    </div>
+    <div class="stat-card">
+      <div class="number">67%</div>
+      <div class="label">Sales cycle compression delivered for enterprise clients using on-prem AI validation and hyperscaler funding motions</div>
+    </div>
+  </div>
+</div>
+
+<!-- PLAYS -->
+<div class="container">
+  <div class="section">
+    <div class="section-header">
+      <div class="section-tag">Three High-Leverage Plays</div>
+      <h2>How I'd Position the Partnership Portfolio in 90 Days</h2>
+    </div>
+
+    <div class="alert-box">
+      <strong>The obvious play is wrong:</strong> Treating NVIDIA, Anthropic, and OpenAI as three equal co-sell partners — as the JD implies — is now a channel conflict waiting to happen. The data shows one clean anchor, two competitor-partners that need a subcontract frame, and a commercial fault line in the Azure OpenAI stack that most candidates won't surface. Each play below addresses one of these conditions specifically.
+    </div>
+
+    <div class="plays-grid">
+
+      <!-- Play 1 -->
+      <div class="play-card">
+        <span class="play-tag">Play 1 — The Clean Anchor</span>
+        <h3>NVIDIA First: The Only Partner Without a Consulting Army</h3>
+        <p class="play-body">
+          NVIDIA has not launched a competing consulting JV. Inception, DGX Cloud, and NIM microservices are still pure distribution plays — no channel conflict, no Forward Deployed Engineers competing for the same enterprise implementation accounts. NIM's modular, production-ready deployment model is the right vehicle for accelerating enterprise AI pilots in any vertical. NVIDIA is where the first branded joint offer gets built and the first US revenue number gets set — not because it's the most obvious choice, but because it's the only one of the three named partners that isn't simultaneously building a competing services arm.
+        </p>
+        <div class="target-chips">
+          <span class="chip">NVIDIA Inception</span>
+          <span class="chip">DGX Cloud</span>
+          <span class="chip">NIM Microservices</span>
+          <span class="chip">NVIDIA GTC</span>
+        </div>
+        <div class="proof-point">
+          <strong>Pattern match:</strong> Built the AI sales agent at DoiT adopted by the Head of Industry GTM at AWS (L8), generating <strong>$3M in pipeline from a single briefing event</strong>. The same intelligence-led co-sell activation motion applies to NVIDIA's field team — positioning the firm as the named implementation partner in NVIDIA account planning.
+        </div>
+      </div>
+
+      <!-- Play 2 -->
+      <div class="play-card">
+        <span class="play-tag">Play 2 — Reframe the Conflict</span>
+        <h3>Lock the JV Subcontract Window Before It Closes</h3>
+        <p class="play-body">
+          OpenAI's 150-person Tomoro team and Anthropic's Goldman/Blackstone JV cannot cover $5.5B in PE-backed enterprise AI deployment demand at scale. The subcontract window is open now and will close within 12–18 months as the JVs staff up. A global engineering and consulting firm with vertical depth in Finance, Healthcare, Travel, and Media is exactly the delivery layer these JVs need for complex, multi-system enterprise integrations. The motion: position the firm as the preferred overflow implementation partner — by approaching JV business development leads directly, not the vendor partner teams — before EPAM, Accenture, or Cognizant takes that conversation.
+        </p>
+        <div class="target-chips">
+          <span class="chip">OpenAI Deployment Co. (Tomoro)</span>
+          <span class="chip">Anthropic JV (Goldman + Blackstone)</span>
+          <span class="chip">EPAM (confirmed Anthropic partner)</span>
+        </div>
+        <div class="proof-point">
+          <strong>Pattern match:</strong> At DoiT, identified a competitor's delivery capacity gap and built a co-branded joint GTM motion with CrowdStrike targeting MSSPs in under 60 days. <strong>"FinSecOps"</strong> converted a potential conflict into a referenceable two-tier distribution channel.
+        </div>
+      </div>
+
+      <!-- Play 3 -->
+      <div class="play-card">
+        <span class="play-tag">Play 3 — The Hidden Fault Line</span>
+        <h3>Resolve the Azure OpenAI MACC Conflict Before It Kills Margin</h3>
+        <p class="play-body">
+          Enterprise clients consuming Azure OpenAI generate margin on Microsoft's commercial rails (MACC credits). As OpenAI Deployment Company activates its own field motion against the same accounts, consulting margin gets compressed from two directions — Microsoft MACC locks in the commercial track while OpenAI's own FDEs compete for the implementation SOW. The Head of AI Partnerships US must segment the account base: which accounts stay on the Azure OpenAI track (protect margin, leverage MACC) and which get the first-party OpenAI frame (JV subcontract positioning). Without this segmentation, the field loses deals to OpenAI's own team with no pipeline attribution and no margin protection.
+        </p>
+        <div class="target-chips">
+          <span class="chip">Azure OpenAI (MACC-protected)</span>
+          <span class="chip">OpenAI Deployment Co. (first-party)</span>
+          <span class="chip">Microsoft MACC / CSP track</span>
+        </div>
+        <div class="proof-point">
+          <strong>Pattern match:</strong> At Cutover, routed enterprise FSI deals through AWS hyperscaler funding programs to protect services margin — compressing sales cycles <strong>from 18 months to 180 days</strong> while keeping implementation revenue on the firm's P&L rather than the hyperscaler's.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- 90-DAY PLAN -->
+<div class="container">
+  <div class="plan-section">
+    <div class="section-header">
+      <div class="section-tag">Execution Roadmap</div>
+      <h2>90-Day Activation Plan</h2>
+    </div>
+    <div class="plan-grid">
+
+      <div class="phase-card">
+        <div class="phase-header">
+          <div class="phase-num">1</div>
+          <div class="phase-meta">
+            <div class="phase-label">Days 1–30</div>
+            <h3>Land: Map the Conflict</h3>
+          </div>
+        </div>
+        <div class="phase-body">
+          <ul>
+            <li>Audit existing NVIDIA, Anthropic, and OpenAI partnership agreements — flag any co-sell or exclusivity terms that conflict with JV delivery motions</li>
+            <li>Segment the account base: Azure OpenAI (MACC-protected) vs. first-party OpenAI — map the margin exposure before field teams surface it as lost deals</li>
+            <li>Identify OpenAI Deployment Company and Anthropic JV business development leads (not vendor partner teams) for subcontract positioning conversations</li>
+            <li>Assess NVIDIA Inception status and map the accounts where DGX Cloud or NIM is the right pilot vehicle</li>
+          </ul>
+          <div class="deliverable-box">
+            <span>Day 30 Deliverable</span>
+            Account segmentation map (MACC vs. first-party) + NVIDIA Inception status assessment + JV BD contact list for subcontract outreach
+          </div>
+        </div>
+      </div>
+
+      <div class="phase-card">
+        <div class="phase-header">
+          <div class="phase-num">2</div>
+          <div class="phase-meta">
+            <div class="phase-label">Days 31–60</div>
+            <h3>Expand: Lock the Subcontract</h3>
+          </div>
+        </div>
+        <div class="phase-body">
+          <ul>
+            <li>Launch first NVIDIA co-branded pilot proposal — NIM deployment with firm's integration layer for a warm enterprise account</li>
+            <li>Open formal subcontract conversations with OpenAI Deployment Company and Anthropic JV — position the firm as preferred overflow partner for verticals requiring deep enterprise integration (FSI, Healthcare, Travel)</li>
+            <li>Publish the MACC segmentation policy with account management — clear rules for which accounts stay on Azure OpenAI rails vs. first-party OpenAI frame</li>
+          </ul>
+          <div class="deliverable-box">
+            <span>Day 60 Deliverable</span>
+            First NVIDIA-partnered pilot proposal in-flight + one JV subcontract term sheet in negotiation + MACC segmentation policy approved
+          </div>
+        </div>
+      </div>
+
+      <div class="phase-card">
+        <div class="phase-header">
+          <div class="phase-num">3</div>
+          <div class="phase-meta">
+            <div class="phase-label">Days 61–90</div>
+            <h3>Scale: Revenue + Governance</h3>
+          </div>
+        </div>
+        <div class="phase-body">
+          <ul>
+            <li>Close the first NVIDIA-partnered pilot and convert to a production SOW — establish the firm as a named NVIDIA delivery partner in US field planning cycles</li>
+            <li>Sign one JV subcontract agreement (OpenAI Deployment Co. or Anthropic) — first external proof point as the preferred overflow implementation partner</li>
+            <li>Publish the AI Partnership Governance Layer — the internal framework that defines accountability when NVIDIA, Anthropic, and OpenAI agents run together in production, preventing the 9-month multi-agent drift problem</li>
+          </ul>
+          <div class="deliverable-box">
+            <span>Day 90 Deliverable</span>
+            First NVIDIA pilot closed + one JV subcontract signed + AI Partnership Governance Layer published for delivery teams
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- WHY ME -->
+<div class="why-section">
+  <div style="max-width: 960px; margin: 0 auto;">
+    <div class="section-tag">Why Leo Thornton</div>
+    <h2>The Track Record Behind the Plays</h2>
+    <div class="why-grid">
+
+      <div class="why-card">
+        <span class="why-icon">⚙️</span>
+        <h4>Zero-to-One Builder</h4>
+        <p>Built DoiT's enterprise indirect channel from zero — $30M+ in partner-sourced pipeline in six months against a $1.5M quota (20x). Deal-registration system shipped in week one. Systems before scale.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-icon">🤖</span>
+        <h4>AI GTM Architect</h4>
+        <p>Built the AI sales agent voluntarily adopted by the Head of Industry GTM at AWS (L8), generating $3M in pipeline from a single briefing event. AWS Certified AI Practitioner. GCP Generative AI Leader.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-icon">💳</span>
+        <h4>Hyperscaler Commercial Mechanics</h4>
+        <p>Deep experience with MACC, CPPO, MAP, EDP, and ISV Partner Path across AWS, GCP, and Azure. I know how margin flows through marketplace rails — and where it gets compressed when co-sell motions conflict.</p>
+      </div>
+
+      <div class="why-card">
+        <span class="why-icon">🔗</span>
+        <h4>Conflict-to-Channel Conversion</h4>
+        <p>Turned a competitor's delivery gap into a co-branded two-tier distribution play in 60 days. The same pattern applies to positioning any global consulting firm as the AI JVs' preferred overflow implementer.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-left">
+    <strong>Leo Thornton</strong> — AI Partnerships &amp; Ecosystem GTM Leader<br>
+    <a href="mailto:leondrus.thornton@gmail.com">leondrus.thornton@gmail.com</a>
+  </div>
+  <div class="footer-right">
+    Prepared for <strong>Justian Blount</strong>, Practice Director — EMBS<br>
+    Happy to go deeper on any of these plays in our Thursday conversation.
+  </div>
+</div>
+
+</body>
+</html>
